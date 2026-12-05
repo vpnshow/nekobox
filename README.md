@@ -6,8 +6,27 @@
 
 **NekoBox for Android** 是基于 **sing-box** 的 Android 代理客户端。原项目于 **2026 年 11 月 21 日**归档，本文保留供仍在使用旧版的用户查阅。[维护者归档说明](https://matsuridayo.github.io/project-archive/)
 
-**支持协议**：\
-HTTPS、Hysteria、NaïveProxy、Shadowsocks、SOCKS5、SSH、Trojan、TUIC、V2Ray、WireGuard、Xray 等。
+<a name="nekobox-get-subscription-url"></a>
+
+## 获取订阅地址
+
+登录机场用户中心，复制 **NekoBox 兼容的节点订阅地址**，再[新建订阅分组](#nekobox-create-subscription-group)导入。旧版 NekoBox 从订阅中读取节点，分流需在客户端单独设置。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
+
+<a name="nekobox-download"></a>
+
+## NekoBox 客户端下载
+
+<img src="https://i.eoht.net/logo/nekobox.webp" alt="" width="28"> [**NekoBox for Android**](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases)
+
+查看原项目的历史安装包和版本说明。
+
+**支持协议**：HTTPS、Hysteria、NaïveProxy、Shadowsocks、SOCKS5、SSH、Trojan、TUIC、V2Ray、WireGuard、Xray 等。
 
 | 核对项 | 说明 |
 | --- | --- |
@@ -18,28 +37,9 @@ HTTPS、Hysteria、NaïveProxy、Shadowsocks、SOCKS5、SSH、Trojan、TUIC、V2
 
 [原项目说明](https://github.com/MatsuriDayo/NekoBoxForAndroid/blob/main/README.md)明确：**Trojan-Go、NaïveProxy、Mieru 依赖对应插件**；订阅仅解析节点，忽略分流规则。另需注意，Google Play 同名版本自 2024 年 5 月起由第三方控制，不是此开源项目的发行版；本文使用下方原项目 Releases。
 
-<a name="nekobox-download"></a>
-
-## NekoBox 客户端下载
-
-<img src="https://i.eoht.net/logo/nekobox.webp" alt="" width="28"> [**NekoBox for Android**](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases)
-
-查看原项目的历史安装包和版本说明。
-
 <a name="nekobox-subscription-setup"></a>
 
 ## NekoBox 添加订阅
-
-<a name="nekobox-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议关闭浏览器自动翻译，避免订阅链接被错误处理。
 
 <a name="nekobox-create-subscription-group"></a>
 
