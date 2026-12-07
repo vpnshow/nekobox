@@ -12,8 +12,6 @@
 
 登录机场用户中心，复制 **NekoBox 兼容的节点订阅地址**，再[新建订阅分组](#nekobox-create-subscription-group)导入。旧版 NekoBox 从订阅中读取节点，分流需在客户端单独设置。
 
-复制地址前可关闭浏览器自动翻译，避免链接被改写。
-
 ✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 
 按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
@@ -31,11 +29,11 @@
 | 核对项 | 说明 |
 | --- | --- |
 | 平台 | 本文仅讲 NekoBox for Android |
-| 版本范围 | 截图为旧版界面示例，未逐版本实测，菜单以设备上安装的版本为准 |
-| 导入格式 | 支持常见节点链接及多种订阅格式；订阅中的分流规则不会随节点导入 |
+| 截图 | Android 旧版界面 |
+| 导入格式 | 支持常见节点链接及多种订阅格式 |
 | 权限 | 首次连接允许 Android VPN；部分协议还需要单独安装插件 |
 
-[原项目说明](https://github.com/MatsuriDayo/NekoBoxForAndroid/blob/main/README.md)明确：**Trojan-Go、NaïveProxy、Mieru 依赖对应插件**；订阅仅解析节点，忽略分流规则。另需注意，Google Play 同名版本自 2024 年 5 月起由第三方控制，不是此开源项目的发行版；本文使用下方原项目 Releases。
+[原项目说明](https://github.com/MatsuriDayo/NekoBoxForAndroid/blob/main/README.md)列出需要插件的协议，包括 **Trojan-Go、NaïveProxy 和 Mieru**。Google Play 同名版本自 2024 年 5 月起由第三方控制，本文使用下方原项目 Releases。
 
 <a name="nekobox-subscription-setup"></a>
 
@@ -51,7 +49,7 @@
 4. 粘贴订阅地址并保存
 5. 更新分组拉取节点
 
-确认分组更新后出现节点，再返回主页选择节点连接。Clash 订阅能解析出节点，不代表其中的策略组、DNS 和规则已经迁入。
+分组更新后，返回主页选择节点连接。从 Clash 迁移时，可对照原配置的策略组、DNS 和分流规则，在 NekoBox 中设置对应选项。
 
 <a name="nekobox-add-node-manually"></a>
 
@@ -118,7 +116,7 @@ Naïve / Hysteria / TUIC / SSH / WireGuard / ShadowTLS
 
 ## 订阅与连接排查
 
-- **更新后没有节点**：检查返回内容、订阅格式与账号状态，确认不是网页链接；查看分组更新错误，不把节点数为零当作正常导入。
+- **更新后没有节点**：查看分组更新错误，检查订阅格式、账号状态及链接返回的内容。
 - **只有某个协议失败**：检查对应插件版本与架构，按原项目的插件说明安装，不从不明镜像替换核心。
-- **连接后应用仍直连**：检查分应用代理名单与本地路由；订阅里的分流规则原本就不会导入，需要自己配置。
+- **连接后应用仍直连**：检查分应用代理名单与本地路由。
 - **切换网络或锁屏后断线**：检查其他 VPN 冲突与电池后台限制，重连后再用真实请求验证。
